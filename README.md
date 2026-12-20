@@ -19,5 +19,6 @@ El generador sirve como muestra para un servicio de personalización dirigido a 
 
 - [Borrador bilingüe del anuncio de Fiverr](marketplace/FIVERR_GIG.md)
 - [Lista de publicación y límites del servicio](marketplace/LAUNCH_CHECKLIST.md)
+- [Requisitos y fuentes de Fiverr](marketplace/PLATFORM_NOTES.md)
 
 La publicación del anuncio, la verificación del vendedor, el retiro de fondos y el contacto con clientes no están conectados en este repositorio.
