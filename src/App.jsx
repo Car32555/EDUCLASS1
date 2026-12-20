@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 
-const money = (value) => new Intl.NumberFormat("es-ES", {
-  style: "currency", currency: "EUR", maximumFractionDigits: 0
+const money = (value, currency) => new Intl.NumberFormat("es-ES", {
+  style: "currency", currency, maximumFractionDigits: 0
 }).format(Number(value) || 0);
 
 export default function App() {
@@ -11,6 +11,7 @@ export default function App() {
   const [sessions, setSessions] = useState(8);
   const [price, setPrice] = useState(25);
   const [materials, setMaterials] = useState(0);
+  const [currency, setCurrency] = useState("EUR");
   const [expiry, setExpiry] = useState(14);
 
   const total = useMemo(() => (Number(sessions) || 0) * (Number(price) || 0) + (Number(materials) || 0), [sessions, price, materials]);
@@ -42,6 +43,16 @@ export default function App() {
           </label>
           <label>Asignatura
             <input value={subject} onChange={(e) => setSubject(e.target.value)} placeholder="Ej. Matemáticas" />
+          </label>
+          <label>Moneda
+            <select value={currency} onChange={(e) => setCurrency(e.target.value)}>
+              <option value="EUR">Euro (EUR)</option>
+              <option value="USD">Dólar estadounidense (USD)</option>
+              <option value="MXN">Peso mexicano (MXN)</option>
+              <option value="COP">Peso colombiano (COP)</option>
+              <option value="ARS">Peso argentino (ARS)</option>
+              <option value="CLP">Peso chileno (CLP)</option>
+            </select>
           </label>
           <div className="input-row">
             <label>Número de clases
@@ -75,15 +86,15 @@ export default function App() {
             <div><span>PROFESOR/A</span><strong>{teacher || "Tu nombre"}</strong></div>
           </div>
           <div className="package-box">
-            <div className="package-main"><div><span>PAQUETE</span><strong>{sessions || 0} clases particulares</strong></div><div className="package-price">{money(total)}</div></div>
-            <div className="package-detail"><span>{money(price)} por clase</span><span>Materiales: {money(materials)}</span></div>
+            <div className="package-main"><div><span>PAQUETE</span><strong>{sessions || 0} clases particulares</strong></div><div className="package-price">{money(total, currency)}</div></div>
+            <div className="package-detail"><span>{money(price, currency)} por clase</span><span>Materiales: {money(materials, currency)}</span></div>
           </div>
           <div className="included">
             <h3>¿Qué incluye?</h3>
             <ul><li><span>✓</span> Clases individuales de {subject || "la asignatura"}</li><li><span>✓</span> Plan adaptado al ritmo del alumno</li><li><span>✓</span> Resumen de próximos pasos</li></ul>
           </div>
           <div className="proposal-footer">
-            <div><span>INVERSIÓN POR CLASE</span><strong>{money(perSession)}</strong></div>
+            <div><span>INVERSIÓN POR CLASE</span><strong>{money(perSession, currency)}</strong></div>
             <div><span>PROPUESTA VÁLIDA</span><strong>{expiry || 0} días</strong></div>
           </div>
           <p className="proposal-note">Las fechas y el horario se acuerdan al aceptar la propuesta.</p>
