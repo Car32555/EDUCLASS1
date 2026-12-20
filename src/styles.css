@@ -21,6 +21,7 @@ h1 em,.proposal-title em { color:#6a9875; font-style:normal; }
 .form-panel label { display:grid; gap:5px; margin:0 0 12px; color:#65756a; font-size:10px; font-weight:600; }
 input { width:100%; border:1px solid #e1e7e1; border-radius:6px; padding:9px 10px; color:#31483b; font-size:11px; outline-color:#7eb38c; background:#fff; }
 input::placeholder { color:#adb7af; }
+.form-panel select { width:100%; border:1px solid #e1e7e1; border-radius:6px; padding:9px 10px; color:#31483b; background:#fff; font-size:11px; outline-color:#7eb38c; }
 .input-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
 .form-hint { display:flex; align-items:center; gap:7px; color:#929b95; font-size:9px; margin:1px 0 15px; }
 .form-hint span { display:inline-grid; place-items:center; width:13px; height:13px; border:1px solid #aab9ad; border-radius:50%; font-size:8px; }
