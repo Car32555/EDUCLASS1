@@ -4,7 +4,7 @@ Herramienta sencilla para profesores particulares: convierte los detalles de un 
 
 ## Demo
 
-Se publicará en [car32555.github.io/EDUCLASS1](https://car32555.github.io/EDUCLASS1/) cuando Pages quede habilitado en los ajustes del repositorio.
+[Abre la demostración en StackBlitz](https://stackblitz.com/github/Car32555/EDUCLASS1?startScript=dev&title=TutorPropuesta). StackBlitz importa el repositorio público y ejecuta `npm run dev`, con el proyecto y la vista previa en el navegador. GitHub Pages aún requiere habilitación en los ajustes del repositorio.
 
 ## Probar localmente
 
