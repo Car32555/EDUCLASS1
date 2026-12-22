@@ -1,28 +1,35 @@
-# Launch checklist: TutorPropuesta service
+# Lista de publicación: TutorPropuesta
 
-## Before publishing
+## Demo
 
-1. Open the existing TutorPropuesta pull request and review the actual demo and scope.
-2. Use an existing Fiverr seller account if one exists. Do not create a second account to bypass Fiverr's account rules.
-3. Complete the seller profile with truthful information about the account holder.
-4. Complete the email, phone, identity, and personal/business verification Fiverr requests.
-5. Add an original gig-gallery image that accurately represents the proposal tool.
-6. Copy the bilingual listing from [FIVERR_GIG.md](./FIVERR_GIG.md), then check current categories, tags, package options, and delivery times in Fiverr.
-7. Keep customer communication and file delivery in Fiverr.
+1. En [Settings → Pages](https://github.com/Car32555/EDUCLASS1/settings/pages), elige **GitHub Actions** como fuente.
+2. Abre **Actions → Deploy TutorPropuesta** y ejecuta el flujo. También se ejecutará en el próximo cambio a `main`.
+3. Comprueba que el sitio cargue en [car32555.github.io/EDUCLASS1](https://car32555.github.io/EDUCLASS1/).
 
-## To reach the $200 target
+El build y la generación del artefacto ya pasan. El primer intento de despliegue falló con HTTP 404 porque GitHub Pages todavía no está habilitado para el repositorio. El flujo corregido está listo para ejecutarse después de ese ajuste.
 
-At Fiverr's stated 80% seller share, two completed $139 Standard orders produce $222.40 before payout fees, tax, and currency conversion. That calculation does not estimate how quickly orders will arrive. A new Gig may need profile verification, platform review, and time to appear in search.
+## Anuncio y cobro
 
-## Scope to keep clear
+1. Usa una cuenta existente de Fiverr si ya tienes una; no abras una segunda para saltarte sus reglas.
+2. Completa el perfil con datos verdaderos del titular y las verificaciones de email, teléfono e identidad que pida Fiverr.
+3. Configura un método de retiro disponible en tu país.
+4. Sube la portada original generada para el anuncio.
+5. Copia el texto bilingüe de [FIVERR_GIG.md](./FIVERR_GIG.md) y revisa categoría, etiquetas, paquetes y plazos en Fiverr antes de publicar.
+6. Mantén mensajes y entrega de archivos dentro de Fiverr.
 
-- The app prepares a tutoring proposal. It does not process payments or issue tax invoices.
-- Ask for sample prices and wording, never real student records.
-- Do not offer hosting, a domain, or a payment integration unless those items are separately agreed and can be delivered.
-- No social media account is part of this plan.
+## Meta de $200
 
-## Current launch blockers
+Con el 80% que Fiverr atribuye al vendedor, dos pedidos Standard de $139 sumarían $222.40 antes de cargos de retiro, impuestos y conversión. Es una cuenta de planificación; no es una predicción de ventas.
 
-- Fiverr seller account, profile, verification, and payout method are not connected through this workspace.
-- The browser-control helper and local execution helper are unavailable in this session, so account onboarding, gallery upload, and a live test cannot be completed here.
-- A public demo needs to be online before it can be used as a reliable sample. The existing app changes are still in draft PR #1 and have not been merged or deployed.
+## Alcance
+
+- El app prepara una propuesta para clases particulares; no procesa pagos ni genera facturas fiscales.
+- Pide ejemplos de precios y textos, nunca expedientes reales de estudiantes.
+- No ofrezcas hosting, dominio ni pagos integrados si no se acuerdan y pueden entregarse.
+- Esta vía no requiere publicar en redes sociales.
+
+## Pendientes verificados
+
+- Pages requiere habilitación en los ajustes del repo; el intento de despliegue falló con 404: [registro de GitHub Actions](https://github.com/Car32555/EDUCLASS1/actions/runs/50978611354).
+- El perfil, la verificación y el retiro de Fiverr no están enlazados a este espacio de trabajo.
+- El helper de Chrome falla al iniciar con `No such file or directory`, así que no pude completar el onboarding, subir la imagen ni publicar el Gig desde aquí.
