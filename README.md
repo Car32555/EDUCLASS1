@@ -2,6 +2,10 @@
 
 Herramienta sencilla para profesores particulares: convierte los detalles de un paquete de clases en una propuesta comercial limpia que se puede imprimir o guardar como PDF.
 
+## Demo
+
+Se publicará en [car32555.github.io/EDUCLASS1](https://car32555.github.io/EDUCLASS1/) cuando Pages quede habilitado en los ajustes del repositorio.
+
 ## Probar localmente
 
 ```sh
