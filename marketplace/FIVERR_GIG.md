@@ -17,6 +17,8 @@ I will customize a simple browser-based proposal generator for your tutoring or 
 
 Your branded tool can collect the learner, subject, lesson count, price, and materials, calculate the package total, and create a clean proposal that can be printed or saved as PDF. I will adapt the wording and colors to your brand and provide the source files with setup instructions.
 
+**Browser demo:** [Open the TutorPropuesta sample in StackBlitz](https://stackblitz.com/github/Car32555/EDUCLASS1?startScript=dev&title=TutorPropuesta). It opens the public project with its browser preview.
+
 **Included in the Standard package**
 - One responsive proposal generator based on the TutorPropuesta sample
 - Your business name, colors, and provided logo
@@ -35,6 +37,8 @@ I will confirm the scope in Fiverr before starting. Please order the closest pac
 Personalizaré un generador de propuestas para tu negocio de tutoría o clases particulares.
 
 La herramienta funciona en el navegador: recoge el nombre del estudiante, la asignatura, las clases, el precio y los materiales; calcula el total y prepara una propuesta limpia que se puede imprimir o guardar como PDF. Adaptaré los textos y los colores a tu marca y entregaré los archivos fuente con instrucciones de instalación.
+
+**Demo en navegador:** [Abre la muestra TutorPropuesta en StackBlitz](https://stackblitz.com/github/Car32555/EDUCLASS1?startScript=dev&title=TutorPropuesta). Se abre el proyecto público con su vista previa.
 
 **Incluido en el paquete Standard**
 - Un generador adaptable basado en la muestra TutorPropuesta
