@@ -3,7 +3,7 @@
 Checked against Fiverr's current Help Center on 20 December 2026.
 
 - A Gig needs a title, category, price/packages, description, requirements, and gallery media. Gig creation and publishing require a desktop browser.
-- Fiverr says freelancers receive 80% of a completed order's purchase amount. Two Standard orders at $139 each yield $222.40 before payout fees, taxes, and currency conversion.
+- Fiverr says freelancers receive 80% of a completed order's purchase amount. Two Standard orders at $149 each yield $238.40 before payout fees, taxes, and currency conversion.
 - Publishing requires seller onboarding and accurate personal/business information. Fiverr may require email, phone, and identity verification.
 - Payout choices and transfer time vary by country and provider. The account holder must set these in Fiverr; they are not connected here.
 - Keep buyer messages and file delivery on Fiverr.
