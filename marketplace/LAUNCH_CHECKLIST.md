@@ -17,7 +17,7 @@ La publicación directa en GitHub Pages sigue pendiente: el build pasa, pero el 
 
 ## Meta de $200
 
-Con el 80% que Fiverr atribuye al vendedor, dos pedidos Standard de $139 sumarían $222.40 antes de cargos de retiro, impuestos y conversión. Es una cuenta de planificación; no es una predicción de ventas.
+Con el 80% que Fiverr atribuye al vendedor, dos pedidos Standard de $149 sumarían $238.40 antes de cargos de retiro, impuestos y conversión. Es una cuenta de planificación; no es una predicción de ventas.
 
 ## Alcance
 
