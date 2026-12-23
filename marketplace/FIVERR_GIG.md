@@ -58,8 +58,8 @@ Antes de empezar confirmaré el alcance en Fiverr. Elige el paquete más cercano
 | Package | Price | Delivery | Scope |
 |---|---:|---:|---|
 | Basic | $59 | 3 days | One branded, printable proposal layout with editable fields |
-| Standard | $139 | 5 days | Browser-based proposal generator, total calculation, PDF printing, branding, source files, setup guide, one revision |
-| Premium | $249 | 7 days | Standard package plus three subject-specific versions and one additional revision |
+| Standard | $149 | 5 days | Browser-based proposal generator, total calculation, PDF printing, branding, source files, setup guide, one revision |
+| Premium | $269 | 7 days | Standard package plus three subject-specific versions and one additional revision |
 
 Use Fiverr's current package controls to confirm the final package structure and delivery settings before publishing.
 
@@ -90,7 +90,7 @@ Hosting and domain purchase are not included. I can include setup instructions, 
 
 ## Seller math
 
-Fiverr states that freelancers receive 80% of the purchase amount. Two $139 Standard orders would therefore be **$222.40 before payout fees, taxes, and currency conversion**. This is a target calculation, not a forecast or a promise of sales.
+Fiverr states that freelancers receive 80% of the purchase amount. Two $149 Standard orders would therefore be **$238.40 before payout fees, taxes, and currency conversion**. This is a target calculation, not a forecast or a promise of sales.
 
 ## Policy and profile notes
 
